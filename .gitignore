@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+npm-debug.log*
+
+# Environment secrets
+*.env
+.env.local
+.env.*.local
+
+# Bruno secrets (if any)
+**/environments/*.secret.bru
+
+# Reports
+reports/*.json
+reports/*.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test outputs
+test-results/
+coverage/
